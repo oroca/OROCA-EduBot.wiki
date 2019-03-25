@@ -31,7 +31,7 @@
 # 지원 기기
 * Windows 10 (for Scratch 3.0)
 * macOS      (for Scratch 3.0)
-* Android    ( 5.1 ~ 9.0 )    
+* Android    ( 5.1/Lollipop ~ 9.0/Pie )    
 
 
 [OROCA EduBot 카카오 오픈채팅방 ](https://open.kakao.com/o/gylc1v8)
