@@ -40,6 +40,6 @@
 * 방과후교실 및 사설학원 자체 교유과정 적용
 * Startup 기초 자료활용
 
- 
-[OROCA EduBot 카카오 오픈채팅방 ](https://open.kakao.com/o/gylc1v8)
+# 저장소위치
+*[OROCA EduBot 카카오 오픈채팅방 ](https://open.kakao.com/o/gylc1v8)
 
