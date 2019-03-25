@@ -22,17 +22,24 @@
 
 
 # 지원 언어
-* Android(Blockly) 
-* Arduino IDE(OROCA EduBot 라이브러리)
-* BlockyDuino(블로프로그램으로 펌웨어업데이트)
-* Scratch 3.0
-* Entry
+* Android(Blockly)                            : Blockly기반 블루투스(BLE)로 접속하여 제어하는 안드로이드 App
+* Arduino IDE(OROCA EduBot Board & Library)   : 펌웨어작성을 위한 Board정보 및 Library 제공 
+* EduBotDuino(BlocklyDuino)                   : 블록프로그램작성으로 펌웨어 업로드가능
+* Scratch 3.0                                 : Windows10, MacOS 지원
+* Entry                                       : 웹기반 소프트웨어교육용 툴
 
 # 지원 기기
 * Windows 10 (for Scratch 3.0)
 * macOS      (for Scratch 3.0)
 * Android    ( 5.1/Lollipop ~ 9.0/Pie )    
 
+# 사용범위 
+* 초등학교, 중학교, 고등학교 학교 교실
+* 교육연구기관
+* 메이커 및 전자공학/로봇 취미가
+* 방과후교실 및 사설학원 자체 교유과정 적용
+* Startup 기초 자료활용
 
+ 
 [OROCA EduBot 카카오 오픈채팅방 ](https://open.kakao.com/o/gylc1v8)
 
