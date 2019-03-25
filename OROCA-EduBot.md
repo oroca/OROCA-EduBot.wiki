@@ -21,5 +21,11 @@
 * ROS지원 및 다양하게 커스터마이징이 가능하여 고등학교 이상 및 취미로 활용이 가능 함.
 
 
+# 지원 언어
+* 안드로이드 앱(Blockly), Arduino IDE(OROCA EduBot 라이브러리), Scratch 3.0, BlockyDuino(블로프로그램으로 펌웨어업데이트)
+
+
+
+
 [OROCA EduBot 카카오 오픈채팅방 ](https://open.kakao.com/o/gylc1v8)
 
