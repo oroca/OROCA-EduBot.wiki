@@ -21,12 +21,12 @@
 # 조립하기
  * 부품확인
   메인보드 1개, 확장보드 2개, 34mm휠 2개, 스텝모터(50:1) 2개, 스피커 1개, 볼트 및 나사( M2*6 4개, M2*10 7개) 
- <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144233.jpg" width="600">
+ <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144233.jpg" width="600">.
 
 
  * 출력물 준비
   [EduBot CAD_Files](https://github.com/oroca/OROCA-EduBot/tree/master/01_CAD_Files)에서 Model2를 출력하여 아래 사진과 같이 미리 준비해 둔다.
-<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144552.jpg" width="600">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144552.jpg" width="600">.
 
 
  * 스텝모터 선정리
