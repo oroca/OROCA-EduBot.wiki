@@ -54,6 +54,7 @@
 
   * 왼쪽모터 전선연결하기
  보드위 뒤쪽 버튼에 가까운 곳이 왼쪽모터 드라이버와 연결된 커넥터이다.
+
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145341.jpg" width="600">.
 
 
