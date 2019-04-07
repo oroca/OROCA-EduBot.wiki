@@ -9,7 +9,9 @@
 > [주의2] OLED LCD의 vcc와 gnd핀의 순서가 각 제품마다 다르니 잘 확인 후 구입해야 한다.
 
 # 구입하기 
-PCB와 기타 부품들만 [비트버스](https://smartstore.naver.com/bitbus/products/4320082700)에서 판매하고 있다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/20190306_002950.jpg" width="600">
+1. 외형물을 제외한 PCB와 각 부품을  [비트버스](https://smartstore.naver.com/bitbus/products/4320082700)에서 판매하고 있다.
+2. 외형물은 01_CAD_files 파일들을 참조하여 각 3D프린터에 맞게 구성하여 출력한다.
 
 # 조립하기
  
