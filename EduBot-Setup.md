@@ -1,5 +1,5 @@
 # 직접만들기
   직접 보드를 만들고 싶으면 [부품목록](https://github.com/oroca/OROCA-EduBot/blob/master/02_PCB_Files/OROCA%20EduBot_BOM_link.xlsx)을 참고하여 제작한다. 
 
-> [주의] 스텝모터는 50:1을 사용하고 있다.
-         OLED LCD의 vcc와 gnd핀의 순서가 각 제품마다 다르니 PCB확인 후 구입해야 한다.
+> [주의1] 스텝모터는 50:1을 사용하고 있다.
+> [주의2] OLED LCD의 vcc와 gnd핀의 순서가 각 제품마다 다르니 PCB의 실크스크린과 제품의 핀순서를 확인 후 구입해야 한다.
