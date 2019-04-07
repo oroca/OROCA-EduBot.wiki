@@ -1,7 +1,7 @@
 # 직접 제작하기
 1. 직접 보드를 만들고 싶으면 [부품목록](https://github.com/oroca/OROCA-EduBot/blob/master/02_PCB_Files/OROCA%20EduBot_BOM_link.xlsx)을 참고하여 부품을 구입한다.
 
-2. git허브의 [PCB](https://github.com/oroca/OROCA-EduBot/tree/master/02_PCB_Files)파일 중 거버파일을 샘플업체에 문의하여 제작한다.
+2. git허브의 [PCB](https://github.com/oroca/OROCA-EduBot/tree/master/02_PCB_Files)파일 중 거버파일을 샘플PCB 생산업체에 문의하여 제작한다.
 
 > [주의1] 스텝모터는 50:1을 사용하고 있다.
 
@@ -31,6 +31,9 @@
  * 스텝모터 선정리
   스텝모터 선이 길다. 따라서 아래 사진과 같이 드라이버를 이용하여 모터전선을 정리한다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144651.jpg" width="300">
-<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144830.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144830.jpg" width="300">.
 
-
+ * 모터조립하기
+  M2×10mm 나사를 이용하여 양쪽 모터를 결합한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144914.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145114.jpg" width="300">.
