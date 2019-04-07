@@ -84,12 +84,12 @@
 
  * 앞면 조립하기
   M2×10mm 2개의 나사를 이용하여 앞쪽 홀에 결속한다.
-<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145703.jpg" width="600">.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_151703.jpg" width="600">.
 
  * 윗면 조립하기
   M2×6mm 4개의 볼트를 이용하여 양 옆을 결속한다.
-<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145718.jpg" width="300">
-<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145833.jpg" width="300">.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_151718.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_151833.jpg" width="300">.
 
 
 
