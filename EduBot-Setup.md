@@ -89,7 +89,7 @@
  * 윗면 조립하기
   M2×6mm 4개의 볼트를 이용하여 양 옆을 결속한다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_151718.jpg" width="300">
-<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_151833.jpg" width="300">.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_164833.jpg" width="300">.
 
 
 
