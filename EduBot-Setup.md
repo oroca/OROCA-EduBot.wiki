@@ -15,7 +15,8 @@
 2. 외형물은 01_CAD_files 파일들을 참조하여 각 3D프린터에 맞게 구성하여 출력한다.
 
 # 기구물 출력하기
-  [EduBot CAD_Files](https://github.com/oroca/OROCA-EduBot/tree/master/01_CAD_Files)에서 stl파일을 각 3D프린터
+  [EduBot CAD_Files](https://github.com/oroca/OROCA-EduBot/tree/master/01_CAD_Files)에서 stl파일을 각 3D프린터의 슬라이스 프로그램에 맞게 작성 한 후 출력한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144500.jpg" width="600">
 
 # 조립 하기
  * 부품확인
