@@ -33,24 +33,29 @@
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144651.jpg" width="300">
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144830.jpg" width="300">.
 
+
  * 모터조립하기
   M2×10mm 나사를 이용하여 양쪽 모터를 결합한다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144914.jpg" width="300">
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145114.jpg" width="300">.
+
 
  * 볼캐스터 조립하기
     출력된 볼캐스터를 사진과 같이 결합한다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145124.jpg" width="300">
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145143.jpg" width="300">.
 
+
   * 휠 조립하기
     34mm 휠을 아래 사진과 같이 조립한다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145311.jpg" width="300">
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145307.jpg" width="300">.
 
+
   * 왼쪽모터 전선연결하기
  보드위 뒤쪽 버튼에 가까운 곳이 왼쪽모터 드라이버와 연결된 커넥터이다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145341.jpg" width="600">.
+
 
   * 오른쪽모터 전선연결하기
  왼쪽 커넥터 위쪽의 커넥터가 오른쪽 모터이다.
@@ -64,6 +69,7 @@
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145439.jpg" width="300">.
 
   스피커 위치에 붙인 후에 메이보드의 커넥터에 연결한다.
+
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145454.jpg" width="300">
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145505.jpg" width="300">.
 
