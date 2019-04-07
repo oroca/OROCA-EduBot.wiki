@@ -8,12 +8,18 @@
 
 > [주의2] OLED LCD의 vcc와 gnd핀의 순서가 각 제품마다 다르니 잘 확인 후 구입해야 한다.
 
-# 구입하기 
+# 구매하여 만들기 
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144032.jpg" width="600">
 
 1. 외형물을 제외한 PCB와 각 부품을  [비트버스](https://smartstore.naver.com/bitbus/products/4320082700)에서 판매하고 있다.
 
 2. 외형물은 01_CAD_files 파일들을 참조하여 각 3D프린터에 맞게 구성하여 출력한다.
 
+# 기구물 출력하기
+  [EduBot CAD_Files](https://github.com/oroca/OROCA-EduBot/tree/master/01_CAD_Files)에서 stl파일을 각 3D프린터
+
 # 조립하기
- 
+ 1. 부품을 확인한다.
+ <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144233.jpg" width="600">
+
+2. 
