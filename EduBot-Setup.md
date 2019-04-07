@@ -37,3 +37,53 @@
   M2×10mm 나사를 이용하여 양쪽 모터를 결합한다.
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_144914.jpg" width="300">
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145114.jpg" width="300">.
+
+ * 볼캐스터 조립하기
+    출력된 볼캐스터를 사진과 같이 결합한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145124.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145143.jpg" width="300">.
+
+  * 휠 조립하기
+    34mm 휠을 아래 사진과 같이 조립한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145311.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145307.jpg" width="300">.
+
+  * 왼쪽모터 전선연결하기
+ 보드위 뒤쪽 버튼에 가까운 곳이 왼쪽모터 드라이버와 연결된 커넥터이다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145341.jpg" width="600">.
+
+  * 오른쪽모터 전선연결하기
+ 왼쪽 커넥터 위쪽의 커넥터가 오른쪽 모터이다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145418.jpg" width="600">.
+
+
+  * 스피커 연결하기
+    스피커 선도 너무 길면 위의 모터 전선과 같이 드라이버를 이용해서 정리해도 괜찮을 것이다.
+  먼저 스티커를 제거한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145429.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145439.jpg" width="300">.
+
+  스피커 위치에 붙인 후에 메이보드의 커넥터에 연결한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145454.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145505.jpg" width="300">.
+
+  * 배터리연결
+    메인보드의 가운데 커넥터가 배터리 커넥터이다. 이곳에 연결한다.
+   <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145542.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145606.jpg" width="300">.
+
+   * 필름제거하기
+   ToF센서와 OLED LCD에 필름을 아래 사진과 같이 제거한다.
+   <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145805.jpg" width="600">
+
+ * 앞면 조립하기
+  M2×10mm 2개의 나사를 이용하여 앞쪽 홀에 결속한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145703.jpg" width="600">.
+
+ * 윗면 조립하기
+  M2×6mm 4개의 볼트를 이용하여 양 옆을 결속한다.
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145718.jpg" width="300">
+<img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_145833.jpg" width="300">.
+
+
+
