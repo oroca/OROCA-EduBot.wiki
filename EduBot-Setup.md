@@ -93,6 +93,7 @@
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_164833.jpg" width="300">.
 
 
+
  * 마스크 조립하기
 아래쪽을 먼저 맞춘 후 윗쪽을 손으로 꾹 눌러 완성한다.
 
@@ -100,6 +101,6 @@
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_164925.jpg" width="300">.
 
 
-  * 완성 
 
+  * 완성 
 <img src="https://github.com/oroca/OROCA-EduBot/blob/master/00_EduBot_Images/01/IMG_20190407_164958.jpg" width="600">
